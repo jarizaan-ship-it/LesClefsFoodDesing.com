@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1A1A1A">
+  <title>Les Clefs Food Design — Chef Juan Antonio Gómez</title>
+  <meta name="description" content="Diseño culinario de alta cocina, catering exclusivo y consultoría gastronómica. Chef Juan Antonio Gómez — Bogotá, Colombia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Estilos/style.css">
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header id="site-header">
+  <div class="header-brand">
+    <a href="#hero"><img src="Portafolio/Titulo.png" alt="Les Clefs Food Design" class="titulo-imagen"></a>
+  </div>
+  <div class="header-divider"></div>
+  <!-- Navegación desktop: texto puro con hover dorado -->
+  <nav class="nav-desktop" aria-label="Menu principal">
+    <a href="#chef">Sobre el Chef</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#portafolio">Portafolio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#experiencias">Experiencias</a>
+    <a href="#masterclases">Masterclases</a>
+    <a href="#academia">Academia</a>
+    <a href="#viajes">Viajes</a>
+    <a href="#obsequios">Obsequios</a>
+    <a href="#contacto-sec">Contacto</a>
+  </nav>
+</header>
+
+<!-- Botón hamburguesa para móvil -->
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- Panel lateral del menú móvil -->
+<nav class="nav-panel" id="navPanel" aria-label="Menu movil">
+  <span class="nav-panel-brand">Les Clefs Food Design</span>
+  <ul>
+    <li><a href="#chef"           data-num="01">Sobre el Chef</a></li>
+    <li><a href="#especialidades" data-num="02">Especialidades</a></li>
+    <li><a href="#portafolio"     data-num="03">Portafolio</a></li>
+    <li><a href="#servicios"      data-num="04">Servicios</a></li>
+    <li><a href="#experiencias"   data-num="05">Experiencias</a></li>
+    <li><a href="#masterclases"   data-num="06">Masterclases</a></li>
+    <li><a href="#academia"       data-num="07">Academia</a></li>
+    <li><a href="#viajes"         data-num="08">Viajes</a></li>
+    <li><a href="#obsequios"      data-num="09">Obsequios</a></li>
+    <li><a href="#contacto-sec"   data-num="10">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- Lightbox del portafolio -->
+<div class="lightbox" id="portfolioLightbox" role="dialog" aria-modal="true" aria-label="Detalle del proyecto">
+  <div class="lb-inner">
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">&#x2715;</button>
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <div class="lb-title" id="lbTitle"></div>
+    <p class="lb-text" id="lbText"></p>
+  </div>
+</div>
+
+<main>
+
+  <!-- ══════════════════════════════════════════════════════════
+       1. HERO — Fondo negro, texto blanco y gris claro
+       ══════════════════════════════════════════════════════════ -->
+  <section id="hero" class="seccion seccion--hero">
+    <span class="label">Alta Cocina &middot; Diseño Culinario &middot; Bogotá, Colombia</span>
+    <!-- h1 se vuelve blanco mediante CSS en .seccion--hero h1 -->
+    <h1>Les Clefs<br>Food Design</h1>
+    <!-- Cita en dorado -->
+    <em class="brilon">"El arte de transformar cada mesa en una experiencia memorable"</em>
+    <!-- Párrafo secundario en gris claro (#CCCCCC) mediante .hero-lead -->
+    <p class="lead hero-lead">
+      Creamos experiencias gastronómicas excepcionales para eventos exclusivos,
+      restaurantes y proyectos culinarios de alto nivel.
+    </p>
+    <div class="cta-wrap cta-center">
+      <a href="#servicios"    class="btn-principal">Nuestros Servicios</a>
+      <a href="#contacto-sec" class="btn-ghost">Hacer una Reserva</a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       2. SOBRE EL CHEF
+       ══════════════════════════════════════════════════════════ -->
+  <section id="chef" class="seccion">
+    <div id="chef-section">
+      <div class="chef-photo-wrap fade-up">
+        <img src="Portafolio/FondoChef.jpg" alt="Chef Juan Antonio Gómez" loading="lazy">
+      </div>
+      <div class="chef-bio fade-up" style="transition-delay:0.12s;">
+        <span class="label">El Artífice</span>
+        <h2>Chef Juan Antonio Gómez</h2>
+        <span class="chef-subtitle">Chef Diseñador Culinario</span>
+        <p>Con una trayectoria de 18 años en diseño culinario y gestión gastronómica internacional, el Chef Juan Antonio Gómez aporta una vasta experiencia que ha trascendido fronteras. Sus colaboraciones incluyen proyectos con embajadas internacionales, como la de Colombia en India, donde ha promovido la riqueza y diversidad de la gastronomía latinoamericana.</p>
+        <p>Cada proyecto lleva su sello de excelencia: un equipo multidisciplinario especializado en cocina de autor, pastelería fina, mixología, fotografía gastronómica y estrategia de marca.</p>
+        <div class="chef-stats">
+          <div class="chef-stat">
+            <span class="stat-num">18</span>
+            <span class="stat-label">Años de experiencia</span>
+          </div>
+          <div class="chef-stat">
+            <span class="stat-num">+12</span>
+            <span class="stat-label">Países recorridos</span>
+          </div>
+          <div class="chef-stat">
+            <span class="stat-num">+500</span>
+            <span class="stat-label">Eventos realizados</span>
+          </div>
+        </div>
+        <details>
+          <summary>Leer la historia completa</summary>
+          <div class="historia-inner">
+            <p>En el vasto tapiz de la vida, existen héroes invisibles. Una capa resuena con especial fuerza en mi ser: la de cuidar, salvar y proteger vidas, historias y recuerdos, transformándolos en tradiciones vivas. Mi misión es tender puentes entre los humanos y los alimentos, no solo para saciar el hambre física, sino para nutrir el alma, el arte y el conocimiento.</p>
+            <p>Mis inicios se remontan a finales de los años noventa. Un día memorable, Andrés Bolívar, gran chef del SENA, detonó en mí recuerdos extraordinarios: memorias de mis ocho años, cocinando junto a mi padre una receta ancestral de los aborígenes taínos.</p>
+            <p>Mi padre, un cubano español de sensibilidad sublime, dejó un legado invaluable en las bellas artes. Me enseñó que cocinar es un acto de amor, una forma de conectar con nuestras raíces y de celebrar la vida en cada bocado.</p>
+            <p>Desde entonces, he recorrido más de doce países, absorbiendo técnicas, sabores y culturas que han enriquecido mi visión culinaria. Cada viaje ha sido un capítulo más en esta historia de sabores, saberes y territorios del mundo.</p>
+            <p>Soy Juan Antonio, chef y diseñador culinario, fundador de Les Clefs Food Design, y esta es mi historia de sabores, saberes y territorios del mundo.</p>
+            <img src="Portafolio/Firma.png" class="chef-firma" alt="Firma Chef Juan Antonio Gómez">
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       3. ESPECIALIDADES — Grid con imágenes bien definidas y espaciado amplio
+       ══════════════════════════════════════════════════════════ -->
+  <section id="especialidades" class="seccion">
+    <img src="FotosDecoraciones/Servicios.png" class="decor-img" alt="">
+    <div class="sec-inner">
+      <span class="label">Sabores de autor</span>
+      <h2>Especialidades</h2>
+      <p class="lead sec-lead">Cocina que celebra tradiciones hispánicas, europeas, asiáticas y colombianas, fusionadas con técnicas de alta gastronomía contemporánea.</p>
+
+      <!-- Grid de 3 columnas con tarjetas de imagen + texto -->
+      <div class="especialidades-grid">
+
+        <div class="esp-card" data-img="Portafolio/4.jpg" data-title="Alta Cocina Colombiana" data-text="Reinterpretación de ingredientes autóctonos con técnicas de vanguardia. Sabores del territorio con alma contemporánea.">
+          <div class="esp-img">
+            <img src="Portafolio/4.jpg" alt="Alta Cocina Colombiana" loading="lazy">
+          </div>
+          <div class="esp-body">
+            <span class="esp-tag">Cocina de Autor</span>
+            <h3>Alta Cocina Colombiana</h3>
+            <p>Reinterpretación de ingredientes autóctonos con técnicas de vanguardia. Sabores del territorio con alma contemporánea.</p>
+          </div>
+        </div>
+
+        <div class="esp-card" data-img="Portafolio/1.png" data-title="Pastelería de Autor" data-text="Creaciones dulces artesanales que combinan técnica francesa con productos locales premium y presentación escultórica.">
+          <div class="esp-img">
+            <img src="Portafolio/1.png" alt="Pastelería de Autor" loading="lazy">
+          </div>
+          <div class="esp-body">
+            <span class="esp-tag">Pastelería</span>
+            <h3>Pastelería de Autor</h3>
+            <p>Creaciones dulces artesanales que combinan técnica francesa con productos locales premium y presentación escultórica.</p>
+          </div>
+        </div>
+
+        <div class="esp-card" data-img="Portafolio/2.png" data-title="Mixología de Autor" data-text="Cócteles únicos que fusionan destilados internacionales con ingredientes botánicos colombianos y técnicas innovadoras.">
+          <div class="esp-img">
+            <img src="Portafolio/2.png" alt="Mixología de Autor" loading="lazy">
+          </div>
+          <div class="esp-body">
+            <span class="esp-tag">Mixología</span>
+            <h3>Mixología de Autor</h3>
+            <p>Cócteles únicos que fusionan destilados internacionales con ingredientes botánicos colombianos y técnicas innovadoras.</p>
+          </div>
+        </div>
+
+        <!-- Espacio para foto — al hacer clic muestra título y descripción -->
+        <div class="esp-card" data-img="" data-title="Cenas de Experiencia" data-text="Menús temáticos inmersivos donde cada tiempo cuenta una historia. Maridajes, aromas y sensaciones únicas.">
+          <div class="esp-img esp-img--placeholder"></div>
+          <div class="esp-body">
+            <span class="esp-tag">Experiencias</span>
+            <h3>Cenas de Experiencia</h3>
+            <p>Menús temáticos inmersivos donde cada tiempo cuenta una historia. Maridajes, aromas y sensaciones únicas.</p>
+          </div>
+        </div>
+
+        <div class="esp-card" data-img="" data-title="Panadería Artesanal" data-text="Panes de masa madre, fermentados naturales y recetas ancestrales reconvertidas al gusto contemporáneo.">
+          <div class="esp-img esp-img--placeholder"></div>
+          <div class="esp-body">
+            <span class="esp-tag">Panadería</span>
+            <h3>Panadería Artesanal</h3>
+            <p>Panes de masa madre, fermentados naturales y recetas ancestrales reconvertidas al gusto contemporáneo.</p>
+          </div>
+        </div>
+
+        <div class="esp-card" data-img="" data-title="Fotografía Gastronómica" data-text="Contenido visual premium que convierte cada plato en obra de arte. Identidad visual para marcas y restaurantes.">
+          <div class="esp-img esp-img--placeholder"></div>
+          <div class="esp-body">
+            <span class="esp-tag">Visual</span>
+            <h3>Fotografía Gastronómica</h3>
+            <p>Contenido visual premium que convierte cada plato en obra de arte. Identidad visual para marcas y restaurantes.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       4. PORTAFOLIO — Círculos clickeables con espaciado amplio
+       ══════════════════════════════════════════════════════════ -->
+  <section id="portafolio" class="seccion">
+    <img src="FotosDecoraciones/portafolio.jpg" class="decor-img" alt="">
+    <div class="sec-inner">
+      <span class="label">Creaciones</span>
+      <h2>Portafolio</h2>
+      <p class="lead sec-lead">Una selección de los proyectos más representativos. Cada trabajo refleja el nivel de excelencia y el sello creativo de Les Clefs Food Design.</p>
+
+      <!-- Grid de círculos — cada ítem abre el lightbox con detalles del proyecto -->
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item" data-img="Portafolio/4.jpg" data-title="Cena de Gala Corporativa" data-text="Evento empresarial premium para 200 invitados con menú de autor de 6 tiempos. Ambientación, servicio y cocina en vivo coordinados al detalle.">
+          <div class="portfolio-circle">
+            <img src="Portafolio/4.jpg" alt="Cena de Gala Corporativa" loading="lazy">
+          </div>
+          <div class="portfolio-caption">
+            <h3>Cena de Gala</h3>
+            <p>Eventos corporativos</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-img="Portafolio/2.png" data-title="Coctelería Signature" data-text="Creaciones de mixología exclusiva con ingredientes botánicos colombianos. Barra móvil completa para eventos y lanzamientos de marca.">
+          <div class="portfolio-circle">
+            <img src="Portafolio/2.png" alt="Coctelería Signature" loading="lazy">
+          </div>
+          <div class="portfolio-caption">
+            <h3>Coctelería Signature</h3>
+            <p>Mixología de autor</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-img="Portafolio/3.png" data-title="Laboratorio Itinerante" data-text="Taller móvil de mixología y cocina con ingredientes botánicos y técnicas de vanguardia. Experiencia inmersiva para grupos seleccionados.">
+          <div class="portfolio-circle">
+            <img src="Portafolio/3.png" alt="Laboratorio Itinerante" loading="lazy">
+          </div>
+          <div class="portfolio-caption">
+            <h3>Laboratorio Itinerante</h3>
+            <p>Formación inmersiva</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-img="Portafolio/1.png" data-title="Cóctel Diplomático" data-text="Recepción oficial en la Embajada de Colombia en India. Gastronomía colombiana presentada al mundo con excelencia y rigor protocolar.">
+          <div class="portfolio-circle">
+            <img src="Portafolio/1.png" alt="Cóctel Diplomático" loading="lazy">
+          </div>
+          <div class="portfolio-caption">
+            <h3>Cóctel Diplomático</h3>
+            <p>Embajada Colombia</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-img="" data-title="Consultoría Integral" data-text="Rediseño completo de concepto, carta y estrategia para restaurante en Bogotá. Acompañamiento desde la concepción hasta la apertura.">
+          <div class="portfolio-circle portfolio-circle--placeholder"></div>
+          <div class="portfolio-caption">
+            <h3>Consultoría Integral</h3>
+            <p>Restaurante · Bogotá</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-img="" data-title="Fotografía Gastronómica" data-text="Contenido visual premium que posiciona marcas culinarias en el mercado. Producción profesional para restaurantes y chefs.">
+          <div class="portfolio-circle portfolio-circle--placeholder"></div>
+          <div class="portfolio-caption">
+            <h3>Fotografía Gastronómica</h3>
+            <p>Marcas culinarias</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta-wrap cta-center" style="margin-top:52px;">
+        <a href="Apartados/Portafolio.html" class="btn-principal">Ver Portafolio Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       5. SERVICIOS — Acordeón
+       ══════════════════════════════════════════════════════════ -->
+  <section id="servicios" class="seccion">
+    <img src="FotosDecoraciones/Bienvenida.png" class="decor-img" alt="">
+    <div class="sec-inner">
+      <span class="label">Lo que hacemos</span>
+      <h2>Servicios</h2>
+      <p class="lead sec-lead">Desde eventos corporativos hasta consultoría para restaurantes, ofrecemos soluciones gastronómicas integrales de alta calidad.</p>
+      <div class="services-list">
+
+        <div class="svc-item">
+          <div class="svc-header">
+            <div class="svc-header-left"><span class="svc-num">01</span><h3>Eventos y Catering Exclusivo</h3></div>
+            <div class="svc-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="svc-body"><div class="svc-body-inner">
+            <p>Diseño y ejecución de experiencias culinarias para eventos corporativos, sociales y diplomáticos de alto perfil.</p>
+            <ul class="svc-list">
+              <li>Menús de autor personalizados</li>
+              <li>Coordinación completa del evento</li>
+              <li>Cocina en vivo y estaciones temáticas</li>
+              <li>Servicio de protocolo diplomático</li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="svc-item">
+          <div class="svc-header">
+            <div class="svc-header-left"><span class="svc-num">02</span><h3>Chef Privado Residencial</h3></div>
+            <div class="svc-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="svc-body"><div class="svc-body-inner">
+            <p>Inteligencia alimentaria: diagnóstico de cocina, asesoría en ingredientes premium y clases magistrales en la comodidad de su hogar.</p>
+            <ul class="svc-list">
+              <li>Auditoría completa de cocina y despensa</li>
+              <li>Clases magistrales personalizadas</li>
+              <li>Planificación de menús semanales</li>
+              <li>Chef privado para eventos en casa</li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="svc-item">
+          <div class="svc-header">
+            <div class="svc-header-left"><span class="svc-num">03</span><h3>Consultoría Gastronómica</h3></div>
+            <div class="svc-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="svc-body"><div class="svc-body-inner">
+            <p>Acompañamiento completo para restaurantes y proyectos gastronómicos: desde la concepción hasta la implementación y posicionamiento de marca.</p>
+            <ul class="svc-list">
+              <li>Análisis de viabilidad y modelo de negocio</li>
+              <li>Diseño de concepto gastronómico</li>
+              <li>Ingeniería de menús y food cost</li>
+              <li>Estrategia de marca y marketing</li>
+              <li>Capacitación de equipos</li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="svc-item">
+          <div class="svc-header">
+            <div class="svc-header-left"><span class="svc-num">04</span><h3>Coctelería de Autor</h3></div>
+            <div class="svc-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="svc-body"><div class="svc-body-inner">
+            <p>Mixología creativa con barra móvil completamente equipada para eventos y celebraciones especiales.</p>
+            <ul class="svc-list">
+              <li>Cócteles signature personalizados</li>
+              <li>Barra móvil premium</li>
+              <li>Bartenders certificados</li>
+              <li>Ingredientes botánicos artesanales</li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="svc-item">
+          <div class="svc-header">
+            <div class="svc-header-left"><span class="svc-num">05</span><h3>Fotografía y Diseño de Marca</h3></div>
+            <div class="svc-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="svc-body"><div class="svc-body-inner">
+            <p>Producción de contenido visual gastronómico de alta calidad y estrategia de marca para restaurantes, chefs y proyectos culinarios.</p>
+            <ul class="svc-list">
+              <li>Fotografía gastronómica profesional</li>
+              <li>Video y producción audiovisual</li>
+              <li>Diseño de identidad visual culinaria</li>
+              <li>Estrategia en redes sociales</li>
+            </ul>
+          </div></div>
+        </div>
+
+      </div>
+      <div class="cta-wrap" style="margin-top:48px;">
+        <a href="Apartados/Servicios.html" class="btn-principal">Ver Todos los Servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       6. EXPERIENCIAS CULINARIAS
+       ══════════════════════════════════════════════════════════ -->
+  <section id="experiencias" class="seccion seccion--exp">
+    <div class="sec-inner">
+      <div class="sec-header fade-up">
+        <span class="label">Vivir la gastronomía</span>
+        <h2>Experiencias<br>Culinarias</h2>
+        <p class="lead" style="margin-top:16px;">Talleres, masterclasses y cenas inmersivas donde el arte, la cultura y la gastronomía se fusionan en momentos únicos e irrepetibles.</p>
+      </div>
+      <div class="exp-grid">
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 28V16c0-4.4 3.6-8 8-8s8 3.6 8 8v12"/><line x1="4" y1="28" x2="28" y2="28"/><path d="M13 16h6"/></svg>
+          </div>
+          <h3>Talleres Culinarios</h3>
+          <p>Sesiones prácticas de cocina de autor para grupos reducidos. Aprenda técnicas profesionales en un ambiente dinámico y personalizado.</p>
+          <ul class="exp-list">
+            <li>Máx. 12 participantes</li>
+            <li>Materiales e ingredientes incluidos</li>
+            <li>Degustación al finalizar</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 18V8"/><path d="M12 11l4-4 4 4"/><ellipse cx="16" cy="26" rx="10" ry="3"/></svg>
+          </div>
+          <h3>Masterclass de Mixología</h3>
+          <p>Descubra el mundo de la coctelería de autor. Ingredientes botánicos colombianos, técnicas premium y cócteles que cuentan historias.</p>
+          <ul class="exp-list">
+            <li>Barra completa equipada</li>
+            <li>Recetario exclusivo</li>
+            <li>Certificado de participación</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 4l1.4 4.2H22l-3.7 2.7 1.4 4.2L16 12.4l-3.7 2.7 1.4-4.2L10 8.2h4.6z"/><path d="M8 28v-8h16v8"/><line x1="6" y1="28" x2="26" y2="28"/></svg>
+          </div>
+          <h3>Cenas de Maridaje</h3>
+          <p>Una experiencia sensorial completa: menú de autor diseñado a medida, maridaje de vinos y destilados, y una narrativa gastronómica única.</p>
+          <ul class="exp-list">
+            <li>Menú personalizado</li>
+            <li>Servicio de sommelier</li>
+            <li>Experiencia en su venue</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="11"/><path d="M16 8v8l5 3"/></svg>
+          </div>
+          <h3>Cenas Temáticas</h3>
+          <p>Gastronomía + arte + cultura. Eventos donde cada plato es parte de una narrativa que transporta a los comensales a otra época o lugar.</p>
+          <ul class="exp-list">
+            <li>Concepto visual completo</li>
+            <li>Ambientación temática</li>
+            <li>Menú narrativo</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 16c0-5.5 4.5-10 10-10s10 4.5 10 10c0 5-4 10-10 14C10 26 6 21 6 16z"/><circle cx="16" cy="16" r="3"/></svg>
+          </div>
+          <h3>Rutas de Ingredientes</h3>
+          <p>Recorridos guiados por mercados, fincas y productores locales para conocer el origen de los ingredientes antes de cocinarlos juntos.</p>
+          <ul class="exp-list">
+            <li>Visita a productores locales</li>
+            <li>Taller de cocina en sitio</li>
+            <li>Guía especializado</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-card-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 26h20M10 26V14l6-8 6 8v12"/><rect x="13" y="19" width="6" height="7"/></svg>
+          </div>
+          <h3>Talleres de Pastelería</h3>
+          <p>Técnicas francesas, decoración avanzada, y la creación de piezas que son tan bellas como deliciosas.</p>
+          <ul class="exp-list">
+            <li>Pastelería artesanal premium</li>
+            <li>Técnicas de decoración avanzada</li>
+            <li>Piezas para llevar a casa</li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="cta-wrap exp-cta fade-up">
+        <a href="#contacto-sec" class="btn-principal">Reservar una Experiencia</a>
+        <a href="Apartados/Servicios.html" class="btn-ghost btn-ghost--light">Ver Todos los Servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       7. MASTERCLASES
+       ══════════════════════════════════════════════════════════ -->
+  <section id="masterclases" class="seccion seccion--master">
+    <div class="sec-inner">
+      <div class="sec-header fade-up">
+        <span class="label label--gold">Formación de élite</span>
+        <h2 class="h2--light">Masterclases</h2>
+        <p class="lead lead--light" style="margin-top:16px;">Sesiones magistrales con el Chef Juan Antonio Gómez. Aprenda técnicas de alta cocina, mixología de autor y diseño culinario en formato intensivo.</p>
+      </div>
+      <div class="master-grid">
+
+        <div class="master-card">
+          <div class="master-num">01</div>
+          <div class="master-body">
+            <h3>Alta Cocina Colombiana</h3>
+            <p>Técnicas de vanguardia aplicadas a ingredientes autóctonos. Reinterpretación de recetas tradicionales con plating de alta gastronomía.</p>
+            <div class="master-meta">
+              <span class="master-tag">6 horas</span>
+              <span class="master-tag">Máx. 8 personas</span>
+              <span class="master-tag">Presencial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="master-card">
+          <div class="master-num">02</div>
+          <div class="master-body">
+            <h3>Coctelería y Mixología</h3>
+            <p>El arte de crear cócteles signature con botánicos colombianos. Desde la teoría de los sabores hasta la presentación espectacular en barra.</p>
+            <div class="master-meta">
+              <span class="master-tag">4 horas</span>
+              <span class="master-tag">Máx. 10 personas</span>
+              <span class="master-tag">Presencial / Virtual</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="master-card">
+          <div class="master-num">03</div>
+          <div class="master-body">
+            <h3>Pastelería de Autor</h3>
+            <p>Técnica francesa con alma colombiana. Elaboración de postres escultóricos, chocolatería artesanal y presentación de alto impacto visual.</p>
+            <div class="master-meta">
+              <span class="master-tag">5 horas</span>
+              <span class="master-tag">Máx. 8 personas</span>
+              <span class="master-tag">Presencial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="master-card">
+          <div class="master-num">04</div>
+          <div class="master-body">
+            <h3>Fotografía Gastronómica</h3>
+            <p>Convierte cada plato en obra visual. Iluminación, composición y edición para crear contenido premium que posiciona marcas culinarias.</p>
+            <div class="master-meta">
+              <span class="master-tag">4 horas</span>
+              <span class="master-tag">Máx. 6 personas</span>
+              <span class="master-tag">Presencial / Virtual</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="master-card">
+          <div class="master-num">05</div>
+          <div class="master-body">
+            <h3>Diseño y Concepto de Menús</h3>
+            <p>Aprende a construir una carta gastronómica coherente: identidad, ingeniería de menú, food cost y narrativa culinaria que enamora al cliente.</p>
+            <div class="master-meta">
+              <span class="master-tag">3 horas</span>
+              <span class="master-tag">Máx. 12 personas</span>
+              <span class="master-tag">Virtual</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="master-card">
+          <div class="master-num">06</div>
+          <div class="master-body">
+            <h3>Gastronomía Diplomática</h3>
+            <p>Protocolos de alta mesa, menús para eventos internacionales y presentación de la cocina colombiana ante audiencias globales.</p>
+            <div class="master-meta">
+              <span class="master-tag">4 horas</span>
+              <span class="master-tag">Máx. 10 personas</span>
+              <span class="master-tag">Presencial / Virtual</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="cta-wrap master-cta fade-up">
+        <a href="#contacto-sec" class="btn-principal btn-dorado">Reservar una Masterclass</a>
+        <a href="#experiencias" class="btn-ghost btn-ghost--light">Ver Experiencias</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       8. ACADEMIA
+       ══════════════════════════════════════════════════════════ -->
+  <section id="academia" class="seccion">
+    <div class="sec-inner">
+      <span class="label">Formación gastronómica</span>
+      <h2>Academia</h2>
+      <p class="lead sec-lead">Programas de formación para entusiastas y profesionales que desean elevar su técnica culinaria con bases sólidas y visión innovadora.</p>
+      <div class="prox-grid">
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 28V16c0-4.4 3.6-8 8-8s8 3.6 8 8v12"/><line x1="4" y1="28" x2="28" y2="28"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Cocina de Autor</h3>
+            <p>Técnicas avanzadas de alta cocina colombiana e internacional. Aprende a crear platos con identidad, sabor y estética gastronómica.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 20h20l-2 7H8z"/><path d="M10 20V12c0-3.3 2.7-6 6-6s6 2.7 6 6v8"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Pastelería y Panadería</h3>
+            <p>Masa madre, fermentados naturales y pastelería de autor. Desde los fundamentos clásicos hasta las tendencias más innovadoras.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 18V8"/><path d="M12 11l4-4 4 4"/><ellipse cx="16" cy="26" rx="10" ry="3"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Mixología</h3>
+            <p>Domina el arte de la coctelería de autor. Ingredientes botánicos, técnicas de bartending y creación de cócteles signature.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="10" width="20" height="16" rx="2"/><circle cx="16" cy="18" r="4"/><path d="M12 10V8a2 2 0 014 0v2M16 10V8a2 2 0 014 0v2"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Diseño Culinario</h3>
+            <p>Fotografía gastronómica, emplatado creativo y construcción de marca culinaria. El arte de presentar la gastronomía.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       9. VIAJES GASTRONÓMICOS
+       ══════════════════════════════════════════════════════════ -->
+  <section id="viajes" class="seccion seccion--viajes">
+    <div class="viajes-bg">
+      <img src="FotosDecoraciones/viajes.png" alt="Viajes gastronómicos" class="viajes-img" loading="lazy">
+      <div class="viajes-overlay"></div>
+    </div>
+    <div class="viajes-content fade-up">
+      <span class="label label--gold-dim">Gastronomía sin fronteras</span>
+      <h2 class="h2--light">Viajes<br>Gastronómicos</h2>
+      <p class="lead lead--dim" style="margin-top:16px;">Expediciones culinarias donde la gastronomía se convierte en el hilo conductor del viaje. Territorios, ingredientes y culturas a través de experiencias sensoriales únicas.</p>
+      <div class="viajes-items">
+        <div class="viaje-item">
+          <div class="viaje-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div>
+          <div><strong>Rutas del Sabor</strong><p>Recorridos temáticos por regiones gastronómicas de Colombia y el mundo.</p></div>
+        </div>
+        <div class="viaje-item">
+          <div class="viaje-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L8 8H4l4 4-2 8 6-4 6 4-2-8 4-4h-4z"/></svg></div>
+          <div><strong>Colombia Profunda</strong><p>Inmersión en la gastronomía ancestral de las regiones más auténticas del país.</p></div>
+        </div>
+        <div class="viaje-item">
+          <div class="viaje-ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l4-9 4 4 4-7 4 5"/><circle cx="5" cy="19" r="1" fill="currentColor"/></svg></div>
+          <div><strong>Destinos Internacionales</strong><p>Visitas guiadas a mercados, productores y restaurantes de referencia mundial.</p></div>
+        </div>
+      </div>
+      <div class="cta-wrap" style="margin-top:36px;">
+        <a href="#contacto-sec" class="btn-principal btn-dorado">Solicitar Información</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       10. OBSEQUIOS
+       ══════════════════════════════════════════════════════════ -->
+  <section id="obsequios" class="seccion">
+    <div class="sec-inner">
+      <span class="label">Regalos únicos</span>
+      <h2>Obsequios</h2>
+      <p class="lead sec-lead">Canastas de productos premium, kits de coctelería y experiencias gastronómicas para regalar momentos inolvidables.</p>
+      <div class="prox-grid">
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="14" width="24" height="14" rx="2"/><path d="M4 14h24M16 14V28"/><path d="M16 14c0-4-2-8-6-8s-4 4-2 6 8 2 8 2z"/><path d="M16 14c0-4 2-8 6-8s4 4 2 6-8 2-8 2z"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Canastas Gourmet</h3>
+            <p>Selección curada de productos artesanales, conservas, especias y delicatessen de alta calidad. Personalizadas según el destinatario.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 18V8"/><path d="M12 11l4-4 4 4"/><ellipse cx="16" cy="26" rx="10" ry="3"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Kits de Coctelería</h3>
+            <p>Todo lo necesario para preparar cócteles de autor en casa. Ingredientes botánicos, recetario exclusivo y accesorios premium.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="12" width="20" height="14" rx="2"/><path d="M10 12V10a6 6 0 0112 0v2"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Experiencias de Regalo</h3>
+            <p>Regala una cena privada, una masterclass o una consultoría gastronómica. El regalo más memorable para los amantes de la buena mesa.</p>
+          </div>
+        </div>
+
+        <div class="prox-card">
+          <div class="prox-icon-wrap">
+            <svg class="prox-svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 20h20l-2 7H8z"/><path d="M10 20V12c0-3.3 2.7-6 6-6s6 2.7 6 6v8"/></svg>
+          </div>
+          <div class="prox-body">
+            <h3>Pastelería Personalizada</h3>
+            <p>Tortas, dulces y creaciones de pastelería artesanal diseñadas a medida para ocasiones especiales y celebraciones únicas.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       11. PODCAST
+       ══════════════════════════════════════════════════════════ -->
+  <section id="podcast" class="seccion seccion--podcast">
+    <div class="podcast-inner">
+      <span class="label">Escúchanos</span>
+      <h2>Sabores, Saberes y Territorios</h2>
+      <p class="lead" style="margin:16px auto 28px; text-align:center; max-width:480px;">El podcast del Chef Juan Antonio Gómez sobre gastronomía global</p>
+      <span class="podcast-pill">Próximamente en todas las plataformas</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       12. CONTACTO Y RESERVAS
+       ══════════════════════════════════════════════════════════ -->
+  <section id="contacto-sec" class="seccion seccion--contacto">
+    <div class="contact-layout">
+
+      <div class="contact-info-block fade-up">
+        <span class="label label--gold">Hablemos</span>
+        <h2 class="h2--light">Contacto<br>y Reservas</h2>
+        <p class="lead lead--dim" style="margin-top:16px;">Cuéntenos sobre su evento o proyecto. Respondemos en menos de 24 horas.</p>
+        <div class="contact-detail">
+
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.95 12 19.79 19.79 0 01.88 3.4 2 2 0 012.86 1.22h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91A16 16 0 0015.1 16.92l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="cd-label">Teléfono / WhatsApp</div>
+              <div class="cd-value"><a href="https://wa.me/573157739739" style="color:inherit;">+57 315 773 9739</a></div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="cd-label">Ubicación</div>
+              <div class="cd-value">Bogotá, Colombia</div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="cd-label">Correo</div>
+              <div class="cd-value">
+                <a href="/cdn-cgi/l/email-protection#670d12060906091308090e08040f0201030e1402090603081527000a060e0b4904080a" style="color:inherit;">lesclefsfooddesing@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div>
+              <div class="cd-label">Instagram</div>
+              <div class="cd-value">
+                <a href="https://www.instagram.com/juanantoniochefdisenador" target="_blank" rel="noopener" style="color:inherit;">@juanantoniochefdisenador</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Formulario de contacto -->
+      <div class="fade-up" style="transition-delay:0.12s;">
+        <form class="cform" action="https://formsubmit.co/lesclefsfooddesing@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nueva consulta — Les Clefs Food Design">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="box">
+          <input type="text" name="_honey" style="display:none" tabindex="-1">
+          <input type="text"  name="Nombre"   placeholder="Nombre completo"     required autocomplete="name">
+          <input type="email" name="Email"    placeholder="Correo electrónico"  required autocomplete="email">
+          <input type="tel"   name="Telefono" placeholder="Teléfono / WhatsApp" autocomplete="tel">
+          <select name="Tipo_de_consulta" class="cform-select">
+            <option value="" disabled selected>¿En qué le podemos ayudar?</option>
+            <option value="Catering">Catering para evento</option>
+            <option value="Chef privado">Chef privado en casa</option>
+            <option value="Experiencia">Experiencia culinaria</option>
+            <option value="Masterclass">Masterclass</option>
+            <option value="Consultoria">Consultoría de restaurante</option>
+            <option value="Viaje">Viaje gastronómico</option>
+            <option value="Obsequio">Obsequio gourmet</option>
+          </select>
+          <textarea name="Mensaje" placeholder="Cuéntenos sobre su evento o proyecto…" required></textarea>
+          <button type="submit" class="btn-principal btn-dorado btn-full">Enviar Mensaje</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 <span>Les Clefs Food Design</span> &nbsp;&middot;&nbsp; Chef Juan Antonio Gómez &nbsp;&middot;&nbsp; Bogotá, Colombia</p>
+</footer>
+
+<!-- Botones flotantes de redes sociales -->
+<div id="lcfd-socials" aria-label="Redes sociales">
+  <a href="https://www.facebook.com/share/1AtAkg6Skd/" class="lcfd-soc soc-fb" target="_blank" rel="noopener" aria-label="Facebook">
+    <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/juanantoniochefdisenador" class="lcfd-soc soc-ig" target="_blank" rel="noopener" aria-label="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+  <a href="https://wa.me/573157739739" class="lcfd-soc soc-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+<script src="Estilos/script.js"></script>
+</body>
+</html>
